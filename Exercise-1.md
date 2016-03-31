@@ -18,7 +18,7 @@ You will use this repository to complete the exercise. Please follow these steps
 6. Once you've completed that step, commit your code, push to your remote, and create a pull request. If you've forgotten how to create a pull request, here's some documentation:  
   * https://help.github.com/articles/using-pull-requests
 
-** Extra credit **  
+**Extra credit**  
 If you said "Too easy drill sergeant!" here's something to make it a bit harder, and earn the first 10 projects who've completed this step some chocolate.
 
 In addition to turning the column text red when clicked, add functionality that hides a column when it is double clicked. It should disappear slowly. 
