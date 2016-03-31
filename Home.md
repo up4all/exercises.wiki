@@ -3,5 +3,5 @@ Here you will find links to the instructions for each of the exercises. As a gen
 
 #### Instructions for Exercises
 
-[Exercise 1 - Basic jQuery, Turn Columns Red](https://github.com/up4all/exercises/wiki/Exercise-1)
+[Exercise 1 - Basic jQuery, Turn Columns Red](https://github.com/up4all/exercises/wiki/Exercise-1)  
 [Exercise 2 - Question and Answer, Closing out Tickets](https://github.com/up4all/exercises/wiki/Exercise-2)
