@@ -6,5 +6,5 @@ Here you will find links to the instructions for each of the exercises. As a gen
 [Exercise 1 - Basic jQuery, Turn Columns Red](https://github.com/up4all/exercises/wiki/Exercise-1)  
 [Exercise 2 - Question and Answer, Closing out Tickets](https://github.com/up4all/exercises/wiki/Exercise-2)
 [Exercise 3 - Create rows of images](https://github.com/up4all/exercises/wiki/Exercise-3)
-Exercise 4 - jQuery AJAX with an HTML response
+Exercise 4 - jQuery AJAX with an HTML response  
 Exercise 5 - jQuery with a JSON response
